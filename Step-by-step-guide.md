@@ -20,8 +20,8 @@ Selecteer jouw gewenste data-output.
 * CSV-bestand (voor RAWGraphs)
 * JSON-bestand
 
-Voor Websockets is 20ms ideaal.
+Voor Websockets is een interval van 20ms ideaal.
 Voor CSV en JSON is 100ms geadviseerd.
 
 ### 5. Aan de slag!
-
+Zodra je op 'Start capture' drukt wordt er data doorgevoerd. Vergeet niet om de capture te stoppen om je data in een CSV- of JSON-bestand op te slaan.

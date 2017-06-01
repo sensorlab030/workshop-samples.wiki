@@ -1,6 +1,4 @@
-## Plaats de sensor op een spiergroep
-
-Er zitten twee connectors voor elektrodes aan de onderkant van de sensor; hier klik je dus de elektrodes in. De referentie-elektrode kun je bevestigen aan het losse kabeltje. Je moet alledrie deze elektrodes volgens de onderstaande handleiding aansluiten om ervoor te zorgen dat de sensor juiste data geeft.
+## EMG
 
 1. Thoroughly clean intended area with soap to remove dirt and oil.
 2. Snap electrodes to the sensor's snap connectors.

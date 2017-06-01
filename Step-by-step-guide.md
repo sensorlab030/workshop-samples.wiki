@@ -15,4 +15,13 @@ Herstart de applicatie indien deze al gestart was vóór het aansluiten van de A
 Selecteer de juiste poort. Mac-gebruikers moeten zoeken naar ‘cu.usbmodem’ en voor Windows-gebruikers is het waarschijnlijk ‘COM’ + een nummer. Je kan ze altijd uitproberen als je het niet zeker weet. Zodra er een waarde binnenkomt op je scherm heb je de goede geselecteerd.
 
 ### 4. Setup
+Selecteer jouw gewenste data-output.
+* Websocket (voor Processing)
+* CSV-bestand (voor RAWGraphs)
+* JSON-bestand
+
+Voor Websockets is 20ms ideaal.
+Voor CSV en JSON is 100ms geadviseerd.
+
+### 5. Aan de slag!
 

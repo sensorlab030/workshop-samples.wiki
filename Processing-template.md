@@ -1,10 +1,12 @@
-# Import webSockets
+# Import WebSockets
 
+In Processing > Sketch > Import Library > Add Library
+
+# Template
     import websockets.*;
 
     WebsocketClient wsc;
     float sensorData;
-    
     
     void setup(){
       size(1080,1080);

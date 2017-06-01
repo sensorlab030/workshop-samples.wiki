@@ -6,6 +6,13 @@
 ## Arduino
 
 ### 1. Sluit de Arduino met het SensorShield aan via USB
-Er hoeft nog geen sensor in te zitten.
+Prik ook alvast een sensor in het SensorShield.
+
 ### 2. Open SensorBridge
-Herstart de applicatie indien deze al gestart was.
+Herstart de applicatie indien deze al gestart was vóór het aansluiten van de Arduino.
+
+### 3. Seriële poort
+Selecteer de juiste poort. Mac-gebruikers moeten zoeken naar ‘cu.usbmodem’ en voor Windows-gebruikers is het waarschijnlijk ‘COM’ + een nummer. Je kan ze altijd uitproberen als je het niet zeker weet. Zodra er een waarde binnenkomt op je scherm heb je de goede geselecteerd.
+
+### 4. Setup
+

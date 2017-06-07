@@ -1,1 +1,0 @@
-Here you can find manuals for our Sensor Lab Workshop.

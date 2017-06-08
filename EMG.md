@@ -1,4 +1,6 @@
-## EMG
+## Electromyogram
+
+In other words, a muscle activity sensor.
 
 1. Thoroughly clean intended area with soap to remove dirt and oil.
 2. Snap electrodes to the sensor's snap connectors.

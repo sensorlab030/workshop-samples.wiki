@@ -6,3 +6,4 @@
 4. Peel off the backs of the electrodes to expose the adhesive and apply them to the skin.
 5. Place the reference electrode on a bony or nonadjacent muscular part of your body near the targeted muscle.
 
+![](https://github.com/sensorlab030/workshop-samples/blob/master/wiki-images/emg.jpg)

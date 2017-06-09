@@ -2,7 +2,7 @@
 
 Oftewel, een hartslagsensor.
 
-1. Sluit de connector aan op het sensor-shield. Er gaat een groene LED branden als er verbinding is.
+1. Sluit de connector aan op het SensorShield. Er gaat een groene LED branden als er verbinding is.
 2. Controleer of de sensor vastzit aan het klittenband.
 3. Leg je vinger op het hartje dat op de sensor staat.
 4. Wind het klittenband om je vinger om de sensor vast te maken. Doe het zo strak dat het nog comfortabel om je vinger zit, maar de sensor niet zomaar kan bewegen.

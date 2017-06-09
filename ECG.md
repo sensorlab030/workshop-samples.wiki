@@ -7,6 +7,6 @@ Oftewel, een hartslagsensor.
 3. Leg je vinger op het hartje dat op de sensor staat.
 4. Wind het klittenband om je vinger om de sensor vast te maken. Doe het zo strak dat het nog comfortabel om je vinger zit, maar de sensor niet zomaar kan bewegen.
 
-Nu kun je je hartslag zien in SensorBridge. Om je BPM op te vragen, kun je dit bestand gebruiken [bestand](https://github.com/sensorlab030/workshop-samples/tree/master/processing/workshop_template_bpm).
+Nu kun je je hartslag zien in SensorBridge. Om je BPM op te vragen, kun je [dit bestand](https://github.com/sensorlab030/workshop-samples/tree/master/processing/workshop_template_bpm) gebruiken.
 
 ![](https://github.com/sensorlab030/workshop-samples/blob/master/wiki-images/ecg.jpg)

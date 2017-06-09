@@ -1,12 +1,12 @@
 ## Electrocardiogram
 
-In other words, a heartbeat sensor.
+Oftewel, een hartslagsensor.
 
-1. Plug the sensor in the sensor shield. You should see a green LED lighting up.
-2. Check if the sensor is stuck to the velcro.
-3. Place your finger on the heart icon.
-4. Wrap the velcro around your finger to attach. Not too tight, not too loose.
+1. Sluit de connector aan op het sensor-shield. Er gaat een groene LED branden als er verbinding is.
+2. Controleer of de sensor vastzit aan het klittenband.
+3. Leg je vinger op het hartje dat op de sensor staat.
+4. Wind het klittenband om je vinger om de sensor vast te maken. Doe het zo strak dat het nog comfortabel om je vinger zit, maar de sensor niet zomaar kan bewegen.
 
-You should see your heartbeat in SensorBridge. To retrieve your BPM, use this [file](https://github.com/sensorlab030/workshop-samples/tree/master/processing/workshop_template_bpm).
+Nu kun je je hartslag zien in SensorBridge. Om je BPM op te vragen, kun je dit bestand gebruiken [file](https://github.com/sensorlab030/workshop-samples/tree/master/processing/workshop_template_bpm).
 
 ![](https://github.com/sensorlab030/workshop-samples/blob/master/wiki-images/ecg.jpg)

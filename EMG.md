@@ -1,6 +1,5 @@
 ## Electromyogram
 
-In other words, a muscle activity sensor.
 Of in andere woorden: een sensor die je spieractiviteit meet.
 
 1. Sluit de connector aan op het SensorShield. Er gaat een groene LED branden als er verbinding is.

@@ -9,5 +9,5 @@ Volg eerst de [SensorBridge guide](https://github.com/sensorlab030/workshop-samp
 
 ### Sensorhandleidingen
 
-* [ECG](https://github.com/sensorlab030/workshop-samples/wiki/ECG) (Hartslagsensor)
-* [EMG](https://github.com/sensorlab030/workshop-samples/wiki/EMG) (Spiersensor)
+* [ECG (hartslagsensor)](https://github.com/sensorlab030/workshop-samples/wiki/ECG-(hartslagsensor))
+* [EMG (spiersensor)](https://github.com/sensorlab030/workshop-samples/wiki/EMG-(spiersensor))
